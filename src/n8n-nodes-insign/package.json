@@ -51,8 +51,10 @@
   },
   "overrides": {
     "form-data": "^4.0.6",
+    "cross-spawn": "^7.1.2",
+    "glob": "14.0.6",
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.1"
+      "minimatch": "^11.0.7"
     }
   },
   "devDependencies": {
