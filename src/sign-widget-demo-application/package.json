@@ -17,7 +17,7 @@
     "pdfkit": "^0.21.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "opentype.js": "^2.0.0"
   }
 }
