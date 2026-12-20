@@ -18,6 +18,6 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.66.0",
-    "opentype.js": "^2.0.0"
+    "opentype.js": "^2.0.2"
   }
 }
